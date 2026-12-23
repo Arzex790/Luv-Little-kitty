@@ -387,7 +387,7 @@ body.locked .sig.fixed{display:block}
 
   /* number count-up */
   var nEl = $('n'), counted = false;
-  if(io && !reduce){
+  if(io && nEl && !reduce){
     new IntersectionObserver(function(es, o){
       es.forEach(function(e){
         if(e.isIntersecting && !counted){
@@ -855,3 +855,4 @@ body.locked .sig.fixed{display:block}
 </script>
 
 </body></html>
+```[cite: 1]
